@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>Header</title>
+</head>
+<body>
+<header th:fragment="header" style="background: linear-gradient(90deg, #007bff, #00c6ff); padding: 18px 0;">
+    <div class="container d-flex align-items-center">
+        <!-- Ảnh sinh viên -->
+        <img th:src="@{/images/default.jpg}" alt="Ảnh sinh viên" 
+             style="width: 130px; height: 130px; border-radius: 70%; object-fit: cover; margin-right: 18px;" />
+        <!-- Tiêu đề -->
+        <h1 class="text-white mb-0" style="font-weight: bold;">Nguyễn Nhựt Hào</h1>
+    </div>
+</header>
+</body>
+</html>
